@@ -1,0 +1,11 @@
+{
+  "version": "v1.18.5",
+  "zip_url": "https://github.com/yoonsikpark86-debug/emr-agent-releases/releases/download/v1.18.5/emr-agent-v1.18.5.zip",
+  "sha256": "193c44a232a62f1efb88807f26800b4b6987343cb2124cc6549c4870898c0b5d",
+  "size": 1093149,
+  "notes": "[문제 보고] 창에 메일 주소 단추 추가",
+  "published_at": "2026-12-17T01:34:53Z",
+  "min_from_version": "v1.18.0",
+  "channel": "beta",
+  "signature": "6b0e20c4a131f25a30b53210752cc1f57e2c3c9473a53bb1c7f6169e497aa5dc28e1a3822d97e50a5c409471a7125e24a07f37fac51cf59d376ec0a99aa9bc09"
+}
