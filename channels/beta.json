@@ -1,11 +1,11 @@
 {
-  "version": "v1.18.6",
-  "zip_url": "https://github.com/yoonsikpark86-debug/emr-agent-releases/releases/download/v1.18.6/emr-agent-v1.18.6.zip",
-  "sha256": "5d5cfe9b6f90548c72ec1726349757a92d0acc39b095573ad6aeb2d1ba2e5fac",
-  "size": 1094133,
-  "notes": "[업데이트] 단추가 안 보이던 문제 고침",
-  "published_at": "2026-12-17T02:04:14Z",
+  "version": "v1.18.11",
+  "zip_url": "https://github.com/yoonsikpark86-debug/emr-agent-releases/releases/download/v1.18.11/emr-agent-v1.18.11.zip",
+  "sha256": "be0a2e946aec4877c6080e873660bdd58ef5eb0b0c82049bc6151f9f8b6418d0",
+  "size": 1400446,
+  "notes": "독감 1/2 묻기, 문제 보고 복사 단추, 판 번호 표시, 접수실 그림 설명서, 되돌리기는 아래로만",
+  "published_at": "2026-12-18T00:00:15Z",
   "min_from_version": "v1.18.0",
   "channel": "beta",
-  "signature": "660ecd91fb0e983e4a7926ab0ff449da7cda841510cd50e9ad702fef64384fdc600e3c49ce48565b8fdccc41c48ff983c7860f1ec73c1da58c1ed8d261a41607"
+  "signature": "ad5a1ceb92096dc52268e1887af644a0ab768cb3cc7f1c4772d2f88f03bd0347416786ea210fa6acdce48c8c5001757842da34f765a1382e5ebea5dcf821450e"
 }
