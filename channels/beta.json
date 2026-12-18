@@ -1,11 +1,11 @@
 {
-  "version": "v1.18.11",
-  "zip_url": "https://github.com/yoonsikpark86-debug/emr-agent-releases/releases/download/v1.18.11/emr-agent-v1.18.11.zip",
-  "sha256": "be0a2e946aec4877c6080e873660bdd58ef5eb0b0c82049bc6151f9f8b6418d0",
-  "size": 1400446,
-  "notes": "독감 1/2 묻기, 문제 보고 복사 단추, 판 번호 표시, 접수실 그림 설명서, 되돌리기는 아래로만",
-  "published_at": "2026-12-18T00:00:15Z",
+  "version": "v1.18.14",
+  "zip_url": "https://github.com/yoonsikpark86-debug/emr-agent-releases/releases/download/v1.18.14/emr-agent-v1.18.14.zip",
+  "sha256": "1cf7d4ddea6f179c02dceb402642103a576df5c30d14080ef915d21165b3b695",
+  "size": 1412822,
+  "notes": "서식목록 확인: 목록이 안 굴러가면 다른 방법으로 다시 굴리고, 끝까지 못 읽으면 알림 / 문제 보고 창을 ①②③ 3단계로 / 단축어 질문 뒤 미니바 자동 복귀",
+  "published_at": "2026-12-18T03:50:26Z",
   "min_from_version": "v1.18.0",
   "channel": "beta",
-  "signature": "ad5a1ceb92096dc52268e1887af644a0ab768cb3cc7f1c4772d2f88f03bd0347416786ea210fa6acdce48c8c5001757842da34f765a1382e5ebea5dcf821450e"
+  "signature": "4080f1d4c7e4ae4814959db331924571f5bf916fcc5cfb01716acf3f52c38bfd84790f86b81e438a53adbffba183d28349cfbc6f31871747c42633c497861106"
 }
