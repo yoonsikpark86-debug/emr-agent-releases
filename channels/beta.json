@@ -1,11 +1,11 @@
 {
-  "version": "v1.18.16",
-  "zip_url": "https://github.com/yoonsikpark86-debug/emr-agent-releases/releases/download/v1.18.16/emr-agent-v1.18.16.zip",
-  "sha256": "113a15ba3f213c94b0ca1e8890bb35f47a278e6e351be455c770fcf4c67539f5",
-  "size": 1416222,
-  "notes": "서식목록 확인: 125%에서 [즐겨찾기]가 눌리던 문제, 150·175%에서 [서식열기] 단추를 한 줄로 더 읽던 문제 고침",
-  "published_at": "2026-12-18T06:39:18Z",
+  "version": "v1.18.21",
+  "zip_url": "https://github.com/yoonsikpark86-debug/emr-agent-releases/releases/download/v1.18.21/emr-agent-v1.18.21.zip",
+  "sha256": "baa7a9a0d74f94a45446e04baae04c66da3bd7c219f5ebf20faaba93fc840ef0",
+  "size": 2021810,
+  "notes": "[더보기]에 사용 설명서(한 단계씩 보기) 추가. 배율 200% 이상은 먼저 읽기만 하는 고해상도 진단 뒤 사용(시험 중). 문제 보고 파일에 병원 이름. 설치판 첫 실행 쉬운 안내. 시험이 실제 데이터를 건드리지 않게 격리.",
+  "published_at": "2026-12-19T05:00:18Z",
   "min_from_version": "v1.18.0",
   "channel": "beta",
-  "signature": "4f42b6f363a85e65040abbc97fc5a01efad9d03784b7427f595fd02ea14fcfd033654cc058d299bfb24e8507ec64834bc332f92c0ef2a888cfab54cb16d3d70d"
+  "signature": "1da0d2bea6ce0813732eb06ec441898e3f3a62ede00d2da9d22b6ebcbf73fc40f41f7597e706043f9447d13925abacf2c07012ce7ff9c2250c1a259c5cc39a04"
 }

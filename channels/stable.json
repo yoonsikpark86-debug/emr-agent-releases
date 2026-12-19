@@ -1,0 +1,11 @@
+{
+  "version": "v1.18.21",
+  "zip_url": "https://github.com/yoonsikpark86-debug/emr-agent-releases/releases/download/v1.18.21/emr-agent-v1.18.21.zip",
+  "sha256": "baa7a9a0d74f94a45446e04baae04c66da3bd7c219f5ebf20faaba93fc840ef0",
+  "size": 2021810,
+  "notes": "[더보기]에 사용 설명서(한 단계씩 보기) 추가. 배율 200% 이상은 먼저 읽기만 하는 고해상도 진단 뒤 사용(시험 중). 문제 보고 파일에 병원 이름. 설치판 첫 실행 쉬운 안내. 시험이 실제 데이터를 건드리지 않게 격리.",
+  "published_at": "2026-12-19T05:00:18Z",
+  "min_from_version": "v1.18.0",
+  "channel": "stable",
+  "signature": "c606dbc6ae9f0013845f2bb5430b30e407badabcbdcde8920163c947865ab67ff2ecbb95c7536f5f662c543bb51ef41545fa4664a63814470020c62f256e7007"
+}
