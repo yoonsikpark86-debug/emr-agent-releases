@@ -1,11 +1,11 @@
 {
-  "version": "v1.18.24",
-  "zip_url": "https://github.com/yoonsikpark86-debug/emr-agent-releases/releases/download/v1.18.24/emr-agent-v1.18.24.zip",
-  "sha256": "8479267d56762f53f325998e0c232873288ba297022ca9bea5946087267eb736",
-  "size": 2026334,
-  "notes": "위젯과 작은 창이 화면 배율(150~250%)에 맞춰 커짐. [서식 목록 확인]이 화면 확인부터 차례로(1/3~3/3, 손대지 말기 안내). 고해상도 진단 메뉴는 서식 목록 확인 안으로. 설명서 다듬음.",
-  "published_at": "2026-12-21T01:46:15Z",
+  "version": "v1.18.25",
+  "zip_url": "https://github.com/yoonsikpark86-debug/emr-agent-releases/releases/download/v1.18.25/emr-agent-v1.18.25.zip",
+  "sha256": "a9d4f48a59037980da9381a34e919b8eb2cda6a549ad0d98063b7ccf8c3c0d2f",
+  "size": 2027634,
+  "notes": "창 크기를 실제 글자 크기에 맞춤(로그아웃 없이 배율을 바꿔도 창과 글자가 같이 맞음). 입력칸·문제 보고 창도 같은 배율.",
+  "published_at": "2026-12-21T05:19:58Z",
   "min_from_version": "v1.18.0",
   "channel": "beta",
-  "signature": "2b309c969799ed6b950d6a267ffd30972bd1ff924717885c71c1611b7804b34af123ff70056dd754c376c1b198196a1962214ed0820b7eb8b14f4eff8866a202"
+  "signature": "a3a263b2868241e3cae0ea70bf2ef3e4c75fd9edfb85114cc8ef14a049ac8ef857c4a75832f4b0306d4dc706c6f14fda37ab946c4779ec81930b44498974b106"
 }
